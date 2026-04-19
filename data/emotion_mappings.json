@@ -1,0 +1,29 @@
+{
+  "emotion_moods": {
+    "happy": ["upbeat", "energetic", "cheerful", "positive", "joyful"],
+    "sad": ["melancholic", "slow", "emotional", "tender", "reflective"],
+    "angry": ["intense", "aggressive", "powerful", "dark", "energetic"],
+    "fear": ["dark", "suspenseful", "intense", "minor-key", "mysterious"],
+    "surprise": ["upbeat", "energetic", "unexpected", "dynamic", "exciting"],
+    "disgust": ["dark", "intense", "discordant", "aggressive"],
+    "neutral": ["calm", "relaxing", "ambient", "balanced"]
+  },
+  "mood_energy_map": {
+    "happy": {"min_energy": 0.6, "max_energy": 1.0, "ideal_valence": 0.8},
+    "sad": {"min_energy": 0.0, "max_energy": 0.6, "ideal_valence": 0.2},
+    "angry": {"min_energy": 0.7, "max_energy": 1.0, "ideal_valence": 0.5},
+    "fear": {"min_energy": 0.5, "max_energy": 0.95, "ideal_valence": 0.3},
+    "surprise": {"min_energy": 0.7, "max_energy": 1.0, "ideal_valence": 0.7},
+    "disgust": {"min_energy": 0.6, "max_energy": 0.95, "ideal_valence": 0.2},
+    "neutral": {"min_energy": 0.3, "max_energy": 0.7, "ideal_valence": 0.5}
+  },
+  "emotion_colors": {
+    "happy": "#FFD700",
+    "sad": "#4169E1",
+    "angry": "#FF0000",
+    "fear": "#8B008B",
+    "surprise": "#FF69B4",
+    "disgust": "#556B2F",
+    "neutral": "#808080"
+  }
+}

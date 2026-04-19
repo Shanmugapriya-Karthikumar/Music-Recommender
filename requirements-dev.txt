@@ -1,0 +1,37 @@
+# Development Requirements
+# Install with: pip install -r requirements-dev.txt
+
+# Main dependencies
+-r backend/requirements.txt
+-r frontend/requirements.txt
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-asyncio>=0.20.0
+
+# Code Quality
+pylint>=2.15.0
+flake8>=5.0.0
+black>=23.0.0
+isort>=5.10.0
+
+# Type Checking
+mypy>=0.991
+typing-extensions>=4.5.0
+
+# Documentation
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0
+
+# Debugging
+ipython>=8.0.0
+pdbpp>=0.10.0
+
+# Performance
+line-profiler>=4.0.0
+
+# Development Tools
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.20.0
